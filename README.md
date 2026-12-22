@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF66&center=true&vCenter=true&width=700&height=100&lines=root%40nxseif%3A~%23+whoami;Linux+%2F+Network+Namespaces+%2F+Bash" alt="Terminal Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF66&center=true&vCenter=true&width=700&height=100&lines=root%40v%3A~%23+whoami;Linux+%2F+Network+Namespaces+%2F+Bash" alt="Terminal Header" />
 </div>
 
 <p align="center">
